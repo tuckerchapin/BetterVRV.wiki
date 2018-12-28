@@ -29,4 +29,4 @@ Post-scenes (after-credits, post-op, etc.) are sequences of actual content that 
 
 ### Previews
 
-Previews are pretty self-explanatory. They often occur in the last 15-30 seconds of an episode and are often lead by a "preview" title card and end with the end of the episode. Previews _include_ the preview title card and most content that comes afterward.
+Previews are pretty self-explanatory. They often occur in the last 15-30 seconds of an episode and are often lead by a "preview" title card and end with the end of the episode. Previews _include_ the preview title card and most content that comes afterward. However if it is _just_ a title card, this does not count as a preview and should be left un-marked and the episode marked as "no preview."
