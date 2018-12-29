@@ -24,9 +24,9 @@ Outros are not necessarily the credits, but the whole repeated theme/ending sequ
 
 ### Post-scenes
 
-Post-scenes (after-credits, post-op, etc.) are sequences of actual content that happen after the outro or credits. This is typically disjointed from the main body of content and is sometimes superfluous or a light-hearted skit. Please mark these types of post-outro scenes. They should not include any of the outro or preview.
+Post-scenes (after-credits, post-op, etc.) are **sequences of actual content that happen after the outro or credits**. This is typically disjointed from the main body of content and is sometimes superfluous or a light-hearted skit. Please mark these types of post-outro scenes. They should not include any of the outro or preview.
 
 
 ### Previews
 
-Previews are pretty self-explanatory. They often occur in the last 15-30 seconds of an episode and are often lead by a "preview" title card and end with the end of the episode. Previews _include_ the preview title card and most content that comes afterward. However if it is _just_ a title card, this does not count as a preview and should be left un-marked and the episode marked as "no preview."
+Previews are pretty self-explanatory. They often occur in the last 15-30 seconds of an episode and are often lead by a "preview" title card and end with the end of the episode. Previews _include_ the preview card and most content that comes afterward. However, **if it is _just_ a title card for the next episode, this does not count as a preview** and should be left unmarked and the episode marked as "no preview."
